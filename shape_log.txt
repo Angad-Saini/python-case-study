@@ -1,0 +1,21 @@
+
+ARRAYLAB - SHAPE LOG
+
+1. MARK-SHEET ANALYSIS
+
+Original Marks Array: (4, 3)
+Student Totals: (4,)
+Student Averages: (4,)
+Subject Averages: (3,)
+Pass/Fail Results: (4,)
+
+2. IMAGE PROCESSING
+
+Original Image: (4, 4)
+Brightened Image: (4, 4)
+Flipped Image: (4, 4)
+Cropped Image: (2, 2)
+Threshold Image: (4, 4)
+
+VERIFICATION:
+All array shapes were verified using NumPy's .shape attribute.
