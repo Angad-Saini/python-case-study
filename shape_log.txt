@@ -1,21 +1,34 @@
-
 ARRAYLAB - SHAPE LOG
 
-1. MARK-SHEET ANALYSIS
+These are the shapes printed by main.py using .shape
 
-Original Marks Array: (4, 3)
-Student Totals: (4,)
-Student Averages: (4,)
-Subject Averages: (3,)
-Pass/Fail Results: (4,)
+1. MARK SHEET
 
-2. IMAGE PROCESSING
+Step                                   Array              Shape
+Create mark sheet (5 students x 3)     marks              (5, 3)
+Total of each student (axis=1)         total              (5,)
+Average of each student (axis=1)       average            (5,)
+Average of each subject (axis=0)       subject_average    (3,)
+Pass/Fail mask (True/False)            passed             (5,)
+Result table (name, total, avg, res)   table              (5, 4)
+Highest mark (np.max)                  single number      ()
+Lowest mark (np.min)                   single number      ()
 
-Original Image: (4, 4)
-Brightened Image: (4, 4)
-Flipped Image: (4, 4)
-Cropped Image: (2, 2)
-Threshold Image: (4, 4)
+2. IMAGE LAB
 
-VERIFICATION:
-All array shapes were verified using NumPy's .shape attribute.
+Step                                   Array              Shape
+Create image                           image              (4, 4)
+Brighten by 50                         bright_image       (4, 4)
+Mask of dark pixels (< 128)            dark_mask          (4, 4)  (True/False)
+Brighten only dark pixels              dark_bright_image  (4, 4)
+Flip left to right                     flipped_image      (4, 4)
+Crop rows 0-1, columns 0-1             cropped_image      (2, 2)
+Threshold mask (> 125)                 mask               (4, 4)  (True/False)
+Threshold image                        threshold_image    (4, 4)
+
+NOTES
+- axis=1 removes the subject columns, so we get one value per student (5,).
+- axis=0 removes the student rows, so we get one value per subject (3,).
+- Brighten, flip and threshold keep the same shape as the image.
+- Only crop changes the shape, from (4, 4) to (2, 2).
+- Masks are the same shape as the image, but they hold True/False values.
